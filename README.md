@@ -1,4 +1,4 @@
-# Nghe hiểu Hoa ngữ (Đài Loan)
+# Học tiếng Hoa (Đài Loan)
 
 Web app học tiếng Hoa phồn thể, giọng Đài Loan, cho người Việt bắt đầu từ con số 0. Giao diện tiếng Việt.
 
